@@ -31,8 +31,8 @@ export default function About() {
         </p>
 
         <nav className="nav">
-          <Link href="/">Home</Link>
-          <Link href="/about">About</Link>
+          <Link href="/?utm_campaign=internal_navigation&utm_source=web&utm_medium=nav_link">Home</Link>
+          <Link href="/about?utm_campaign=internal_navigation&utm_source=web&utm_medium=nav_link">About</Link>
         </nav>
 
         <div style={{ margin: '2rem 0' }}>
